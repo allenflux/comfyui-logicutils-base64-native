@@ -1,0 +1,16 @@
+[project]
+name = "comfyui-logicutils-base64-native"
+version = "1.0.0"
+description = "Native offline text Base64 and gzip nodes adapted from ComfyUI-LogicUtils"
+license = { file = "LICENSE" }
+requires-python = ">=3.12"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/comfyui-logicutils-base64-native"
+Upstream = "https://github.com/aria1th/ComfyUI-LogicUtils"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "ComfyUI LogicUtils Base64 (Native)"
+Icon = ""
